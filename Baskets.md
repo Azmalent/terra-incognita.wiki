@@ -9,10 +9,5 @@ By default, it includes the following:
 * Mushrooms
 * Eggs (including turtle eggs)
 * Sweet berries
-* Hazelnuts
-
-Additionally, several items from other mods are included:
-* Foul Berries from [Autumnity](https://www.curseforge.com/minecraft/mc-mods/autumnity)
-* Gooseberries from [Bayou Blues](https://www.curseforge.com/minecraft/mc-mods/bayou-blues)
-* Cherries from [Environmental](https://www.curseforge.com/minecraft/mc-mods/environmental)
-* Mulberries from [Upgrade Aquatic](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic)
+* [Hazelnuts](https://github.com/Azmalent/terra-incognita/wiki/Hazel-Trees)
+* [Several items from other mods](https://github.com/Azmalent/terra-incognita/wiki/Mod-Integration)
