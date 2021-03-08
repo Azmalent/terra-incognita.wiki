@@ -1,0 +1,1 @@
+**Cattails** are a new plant found in swamp biomes. They are two block tall and can be placed in shallow water. You can duplicate cattails like tall flowers by bonemealing them.
