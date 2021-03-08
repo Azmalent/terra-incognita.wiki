@@ -1,6 +1,7 @@
 **[Quark](https://www.curseforge.com/minecraft/mc-mods/quark)**:
 * There are vertical planks, vertical slabs, bookshelves, ladders, posts, hedges and leaf carpets for every wood type.
 * [Hazelnuts](https://github.com/Azmalent/terra-incognita/wiki/Hazel-Trees) can be crafted into sacks for storage.
+* Fairy rings with [marigolds](https://github.com/Azmalent/terra-incognita/wiki/Flowers) are added to savannas.
 * [Baskets](https://github.com/Azmalent/terra-incognita/wiki/Baskets) support drop-in.
 * Custom signs can be edited by right clicking.
 
