@@ -1,0 +1,1 @@
+**Mossy Gravel** is a new decorative block found in swamps. It can also be crafted using gravel and vines (or Hanging Moss if it's enabled)
