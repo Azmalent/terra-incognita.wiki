@@ -4,7 +4,7 @@
 * Sweet Peas: a vine with colorful flowers found in flower forests. Comes in many colors
 * Orchids: jungle flowers that can grow on tree trunks
 * Small cacti
-* Cactus flowers
+* Cactus flowers: sometimes grow on top of cacti. The mechanics will be designed in a way that doesn't break cactus farms. 
 * Giant Lily Pads: a humongous lily pad based on Victoria Regia
 
 **Trees**:
@@ -30,7 +30,7 @@
 
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
-* Blowpipe: a new weapon that can shoot seeds or cactus needles 
+* Blowpipe: a new weapon that can shoot seeds or cactus needles. Cactus needles are obtained by shearing cacti.
 
 **Decorations**:
 * Decorative Baskets: small baskets with no use other than decoration. You can place multiple in one block.
