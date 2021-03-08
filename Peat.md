@@ -2,4 +2,4 @@
 
 Peat increases growth rate of crops by 25% (configurable). This affects both plants on normal peat or crops on peat farmland. Additionally, peat farmland has a 50% chance to avoid being trampled.
 
-**For pack developers**: peat works by forcing a random tick on the plant with the configured chance whenever it receives one. However, if the plant is multiple blocks tall (i.e. sugarcane), the topmost block must be ticked instead. If you have such plants in the pack, you need to add them to `terraincongita:peat_multiblock_plants` tag for them to work properly. By default, it includes sugarcane, bamboo, kelp and [swamp reeds](https://github.com/Azmalent/terra-incognita/wiki/Swamp-Reeds).
+The block tag `terraincongita:peat_multiblock_plants` determines which plants are considered multiple blocks tall. It is required so that the growth rate bonus is properly applied to the topmost block rather than the one on the peat. By default, it includes sugarcane, bamboo, kelp and [swamp reeds](https://github.com/Azmalent/terra-incognita/wiki/Swamp-Reeds).
