@@ -30,7 +30,7 @@
 
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
-* Blowpipe: a new weapon that can shoot seeds or darts made from cactus needles 
+* Blowpipe: a new weapon that can shoot seeds or cactus needles 
 
 **Decorations**:
 * Decorative Baskets: small baskets with no use other than decoration. You can place multiple in one block.
