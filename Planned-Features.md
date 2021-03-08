@@ -1,7 +1,10 @@
 **Plants**:
-* Sweet peas: a vine with colorful flowers found in flower forests. Comes in many colors
+* Oleander and Sage: new tall flowers for Savannas
+* Hibiscus Bush and Jasmine: new tall flowers for Jungles
+* Sweet Peas: a vine with colorful flowers found in flower forests. Comes in many colors
 * Orchids: jungle flowers that can grow on tree trunks
 * Small cacti
+* Giant Lily Pads: a humongous lily pad based on Victoria Regia
 
 **Trees**:
 * Huge 2x2 oaks (like in the old Big Trees mod or Recurrent Complex)
@@ -13,12 +16,14 @@
 * Dragonflies
 * Seagulls
 * Eagles
+* Mudskippers
+* Manta Rays?
 
 **World Generation**:
 * Serpentstone: a beautiful dark green stone
 * Ruin structures
 * Great Forest: an overgrown forest with huge oak trees
-* Mangrove: a marriage between jungle and swamp biomes, complete with huge lilypads and mudskippers!
+* Mangrove: a marriage between jungle and swamp biomes
 * Oasis: a lush sub-biome found in deserts
 * Waterfall Cliffs: a biome inspired by Jade Cliffs from old Biomes O' Plenty
 
