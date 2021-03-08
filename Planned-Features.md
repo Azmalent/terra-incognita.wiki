@@ -1,0 +1,32 @@
+**Plants**:
+* Sweet peas: a vine with colorful flowers found in flower forests. Comes in many colors
+* Orchids: jungle flowers that can grow on tree trunks
+* Small cacti
+
+**Trees**:
+* Huge 2x2 oaks (like in the old Big Trees mod or Recurrent Complex)
+* Ebony, found in deserts
+* Larch, found in mountains
+
+**Mobs**:
+* Moths that are attracted to light sources
+* Dragonflies
+* Seagulls
+* Eagles
+
+**World Generation**:
+* Serpentstone: a beautiful dark green stone
+* Ruin structures
+* Great Forest: an overgrown forest with huge oak trees
+* Mangrove: a marriage between jungle and swamp biomes, complete with huge lilypads and mudskippers!
+* Oasis: a lush sub-biome found in deserts
+* Waterfall Cliffs: a biome inspired by Jade Cliffs from old Biomes O' Plenty
+
+**Tools**:
+* Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
+* Blowpipe: a new weapon that can shoot seeds or darts made from cactus needles 
+
+**Mod Integration**:
+* Patchoulli: an in-game documentation book
+* Charm: barrels, crates and bookcases for every wood type
+* Buzzier Bees: beehives for every wood type and scented candles for every flower
