@@ -11,8 +11,8 @@ By default, it includes the following:
 
 Additionally, several items from other mods are included:
 * Foul Berries from [Autumnity](https://www.curseforge.com/minecraft/mc-mods/autumnity)
-* Gooseberries from [Bayou Blues](https://www.curseforge.com/minecraft/mc-mods/bayou_blues)
+* Gooseberries from [Bayou Blues](https://www.curseforge.com/minecraft/mc-mods/bayou-blues)
 * Cherries from [Environmental](https://www.curseforge.com/minecraft/mc-mods/environmental)
-* Mulberries from [Upgrade Aquatic](https://www.curseforge.com/minecraft/mc-mods/upgrade_aquatic)
+* Mulberries from [Upgrade Aquatic](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic)
 
 Baskets are crafted from **Swamp Reeds** if they are enabled, or Sugarcane otherwise.
