@@ -6,6 +6,6 @@ As of 1.6, Terra Incognita adds the following flowers:
 * Swamp Flowers: **Forget-Me-Not**, **Globeflower** and **Water Flag**. Water Flag is two block tall and can be planted on clay and in shallow water.
 * Savanna Flowers: **Marigold**, **Blue Lupine** and **Snapdragon**. Snapdragon comes in yellow, red and magenta. Marigolds can also grow on sand if there is water within a 7x7x2 area around the sand block. 
 * Jungle Flowers: **Iris** that comes in blue, black and purple.  
-* Arctic Flowers: **Dwarf Fireweed**, **Arctic Poppy**, **Fireweed** and **White Rhododendron**. The last two are tall flowers. Arctic Poppy replaces vanilla poppies in tundra biomes.
+* Arctic Flowers: **Dwarf Fireweed**, **White Dryad**, **Arctic Poppy**, **Fireweed** and **White Rhododendron**. The last two are tall flowers. Arctic Poppy replaces vanilla poppies in tundra biomes.
 
 All of these flowers can be composted, placed in flower pots, pollinated by bees and crafted into dyes/suspicious stew.
