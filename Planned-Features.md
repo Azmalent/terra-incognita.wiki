@@ -4,6 +4,7 @@
 * Sweet Peas: a vine with colorful flowers found in flower forests. Comes in many colors
 * Orchids: jungle flowers that can grow on tree trunks
 * Small cacti
+* Cactus flowers
 * Giant Lily Pads: a humongous lily pad based on Victoria Regia
 
 **Trees**:
