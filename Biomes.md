@@ -1,0 +1,1 @@
+**Tundra** and **Rocky Tundra** are snowless variants of vanilla tundras.
