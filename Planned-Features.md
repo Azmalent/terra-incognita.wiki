@@ -29,6 +29,7 @@
 * Orchard: lush plains with many flowers and apple trees
 * Waterfall Cliffs: a fantasy mountain biome with conifer trees, lakes and many waterfalls
 * Sacred Springs: yeah, that amazing biome they removed from Biomes O' Plenty
+* Hot Springs: another great biome removed from BoP. Springs will possibly have mild regeneration effects (weaker than vanilla regeneration)
 
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
