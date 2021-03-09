@@ -26,7 +26,6 @@
 * Great Forest: an overgrown forest with huge oak trees
 * Mangrove: a marriage between jungle and swamp biomes
 * Oasis: a lush sub-biome found in deserts
-* Waterfall Cliffs: a biome inspired by Jade Cliffs from old Biomes O' Plenty
 
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
