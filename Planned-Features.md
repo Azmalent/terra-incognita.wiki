@@ -37,6 +37,7 @@
 
 **Decorations**:
 * Decorative Baskets: small baskets with no use other than decoration. You can place multiple in one block.
+* Adobe bricks made from peat
 
 **Mod Integration**:
 * Patchoulli: an in-game documentation book
