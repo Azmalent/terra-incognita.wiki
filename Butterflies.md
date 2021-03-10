@@ -5,3 +5,5 @@ There are currently three variants of butterflies:
 * Peacock
 * Brimstone
 * Cabbage White
+
+![Butterflies](https://i.ibb.co/BTZ26rW/2021-03-10-19-20-04.png)
