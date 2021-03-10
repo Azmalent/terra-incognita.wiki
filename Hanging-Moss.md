@@ -5,3 +5,5 @@ Hanging moss works similar to [roots](https://github.com/Azmalent/terra-incognit
 Hanging moss can be smelted to make green dye. Additionally, it can be used to craft mossy cobblestone, bricks and [gravel](https://github.com/Azmalent/terra-incognita/wiki/Decorations).
 
 Blocks hanging moss can be planted on are defined by the `terraincognita:moss_placeable_on` tag.
+
+![Hanging moss](https://media.forgecdn.net/attachments/346/798/2021-03-10_19.png)
