@@ -6,6 +6,7 @@
 * Small cacti
 * Cactus flowers: sometimes grow on top of cacti. The mechanics will be designed in a way that doesn't break cactus farms. 
 * Giant Lily Pads: a humongous lily pad based on Victoria regia
+* Caribou Moss for tundra biomes
 
 **Trees**:
 * Huge 2x2 oaks (like in the old Big Trees mod or Recurrent Complex)
