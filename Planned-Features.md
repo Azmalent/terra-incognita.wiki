@@ -1,11 +1,11 @@
 **Plants**:
 * Oleander and Sage: new tall flowers for Savannas
 * Hibiscus Bush and Jasmine: new tall flowers for Jungles
-* Sweet Peas: a vine with colorful flowers found in flower forests. Comes in many colors
+* Sweet Peas: a vine with colorful flowers found in flower forests
 * Orchids: jungle flowers that can grow on tree trunks
 * Small cacti
 * Cactus flowers: sometimes grow on top of cacti. The mechanics will be designed in a way that doesn't break cactus farms. 
-* Giant Lily Pads: a humongous lily pad based on victoria regia
+* Giant Lily Pads: a humongous lily pad based on Victoria regia
 
 **Trees**:
 * Huge 2x2 oaks (like in the old Big Trees mod or Recurrent Complex)
