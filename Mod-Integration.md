@@ -1,6 +1,7 @@
 **[Quark](https://www.curseforge.com/minecraft/mc-mods/quark)**:
 * There are vertical planks, vertical slabs, bookshelves, ladders, posts, hedges and leaf carpets for every wood type.
 * [Hazelnuts](https://github.com/Azmalent/terra-incognita/wiki/Hazel-Trees) and [Swamp Reeds](https://github.com/Azmalent/terra-incognita/wiki/Swamp-Reeds) can be crafted into storage blocks.
+* [Sweet Peas](https://github.com/Azmalent/terra-incognita/wiki/Sweet-Peas) can be burnt to prevent them from growing.
 * Fairy rings can spawn in savannas with [marigolds](https://github.com/Azmalent/terra-incognita/wiki/Flowers) instead of oxeye daisies.
 * [Baskets](https://github.com/Azmalent/terra-incognita/wiki/Baskets) support drop-in.
 * Custom signs can be edited by right-clicking.
