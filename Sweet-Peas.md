@@ -1,0 +1,3 @@
+Sweet Peas are colorful vines found in flower forests. They come in white and all shades of red, purple and blue. Otherwise they work identical to regular vines.
+
+If Quark is installed and vine burning module is enabled, you can use flint & steel or a fire charge to burn sweet peas, preventing them from growing.
