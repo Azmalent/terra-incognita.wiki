@@ -12,12 +12,14 @@
 * Larch, found in mountains
 
 **Mobs**:
+* Biome-specific butterfly types
 * Moths that are attracted to light sources
 * Dragonflies
 * Seagulls
 * Eagles
 * Mudskippers
 * Manta Rays?
+* Sloths?
 
 **World Generation**:
 * Serpentstone: a beautiful dark green stone
