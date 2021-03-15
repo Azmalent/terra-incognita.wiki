@@ -28,8 +28,7 @@
 * Great Forest: an overgrown forest with huge oak trees
 * Mangrove: a marriage between jungle and swamp biomes
 * Oasis: a lush sub-biome found in deserts
-* Waterfall Cliffs: a fantasy mountain biome with conifer trees, lakes and many waterfalls
-* Sacred Springs: yeah, that amazing biome they removed from Biomes O' Plenty
+* Waterfall Cliffs: a fantasy mountain biome with huge oaks, conifer trees, lakes and many waterfalls. Inspired by Jade Cliffs and Sacred Springs from BoP
 * Hot Springs: another great biome removed from BoP. Springs will possibly have mild regeneration effects (weaker than vanilla regeneration)
 
 **Tools**:
