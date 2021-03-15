@@ -10,4 +10,4 @@ By default, it includes the following:
 * Eggs (including turtle eggs)
 * Sweet berries
 * [Hazelnuts](https://github.com/Azmalent/terra-incognita/wiki/Hazel-Trees)
-* [Several items from other mods](https://github.com/Azmalent/terra-incognita/wiki/Mod-Integration)
+* Several similar items from other mods
