@@ -5,6 +5,7 @@
 * Small cacti
 * Cactus flowers: sometimes grow on top of cacti. The mechanics will be designed in a way that doesn't break cactus farms. 
 * Giant Lily Pads: a humongous lily pad based on Victoria Regia
+* Puffball Mushrooms: giant ball-like mushrooms that can rarely sprout in plains and forests when it's raining. They will eventually disappear if not harvested in time. If you harvest the puffball before it disappears, you can use it to cook some nourishing dishes.
 
 **Trees**:
 * Huge 2x2 oaks (like in the old Big Trees mod or Recurrent Complex)
