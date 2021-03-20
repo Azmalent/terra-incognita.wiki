@@ -10,7 +10,7 @@
 **Trees**:
 * Huge 2x2 oaks (like in the old Big Trees mod or Recurrent Complex)
 * Ebony, found in deserts
-* Larch, found in mountains
+* Larch, found in mountains and cold biomes
 
 **Mobs**:
 * Biome-specific butterfly types
@@ -32,6 +32,7 @@
 * Waterfall Cliffs: a fantasy mountain biome with huge oaks, conifer trees, lakes and many waterfalls. Inspired by Jade Cliffs and Sacred Springs from BoP
 * Hot Springs: another great biome removed from BoP. Springs will possibly have mild regeneration effects (weaker than vanilla regeneration)
 * Fairy Forest: a magical forest biome with two unique wood types: Sunwood and Moonwood
+* Primordial Forest: a swampy rainforest biome with giant dragonflies and tree ferns. Inspired by rainforests of the Carboniferous period.
 
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
