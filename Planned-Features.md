@@ -38,6 +38,7 @@
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
 * Blowpipe: a new weapon that can shoot seeds or cactus needles. Cactus needles are obtained by shearing cacti.
+* Machete: breaks foliage as fast as shears do, but without the drops.
 
 **Decorations**:
 * Decorative Baskets: small baskets with no use other than decoration. You can place multiple in one block.
