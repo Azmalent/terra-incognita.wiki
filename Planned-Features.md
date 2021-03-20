@@ -1,6 +1,7 @@
 **Plants**:
 * Oleander and Sage: new tall flowers for Savannas
 * Hibiscus Bush and Jasmine: new tall flowers for Jungles
+* Cardinal Flowers for swamps
 * Orchids: jungle flowers that can grow on tree trunks
 * Small cacti
 * Cactus flowers: sometimes grow on top of cacti. The mechanics will be designed in a way that doesn't break cactus farms. 
@@ -32,7 +33,7 @@
 * Waterfall Cliffs: a fantasy mountain biome with huge oaks, conifer trees, lakes and many waterfalls. Inspired by Jade Cliffs and Sacred Springs from BoP
 * Hot Springs: another great biome removed from BoP. Springs will possibly have mild regeneration effects (weaker than vanilla regeneration)
 * Fairy Forest: a magical forest biome with two unique wood types: Sunwood and Moonwood
-* Primordial Forest: a swampy rainforest biome with giant dragonflies and tree ferns. Inspired by rainforests of the Carboniferous period.
+* Coal Forest: a swampy rainforest biome with giant dragonflies and Lepidodendron trees. Contains more peat and coal ore than other biomes. Inspired by rainforests of the Carboniferous period.
 
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
