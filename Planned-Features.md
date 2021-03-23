@@ -26,7 +26,6 @@
 **World Generation**:
 * Serpentstone: a beautiful dark green stone
 * Ruin structures
-* Muskeg: a cold swamp biome with huge spruces
 * Great Forest: an overgrown forest with huge oak trees
 * Mangrove: a marriage between jungle and swamp biomes
 * Oasis: a lush sub-biome found in deserts
