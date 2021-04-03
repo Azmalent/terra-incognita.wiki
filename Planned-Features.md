@@ -46,4 +46,4 @@
 **Mod Integration**:
 * Patchoulli: an in-game documentation book
 * Charm: barrels, crates and bookcases for every wood type
-* Buzzier Bees: beehives for every wood type and scented candles for every flower
+* Buzzier Bees: scented candles for every flower
