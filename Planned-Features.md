@@ -1,17 +1,17 @@
 **Plants**:
-* Oleander and Sage: new tall flowers for Savannas
 * Hibiscus Bush and Jasmine: new tall flowers for Jungles
 * Cardinal Flowers for swamps
 * Orchids: jungle flowers that can grow on tree trunks
-* Small cacti
-* Cactus flowers: sometimes grow on top of cacti. The mechanics will be designed in a way that doesn't break cactus farms. 
 * Giant Lily Pads: a humongous lily pad based on Victoria Regia
 * Puffball Mushrooms: giant ball-like mushrooms that can rarely sprout in plains and forests when it's raining. They will eventually disappear if not harvested in time. If you harvest the puffball before it disappears, you can use it to cook some nourishing dishes.
 
 **Trees**:
 * Huge 2x2 oaks (like in the old Big Trees mod or Recurrent Complex)
+* "Baobab" trees (ditto for acacias)
 * Ebony, found in deserts
 * Larch, found in mountains and cold biomes
+* Mangrove White trees, found in mangroves (duh)
+* Palms, found on beaches, islands and oases. Comes with coconuts, a new food source.
 
 **Mobs**:
 * Biome-specific butterfly types
@@ -46,4 +46,5 @@
 **Mod Integration**:
 * Patchoulli: an in-game documentation book
 * Buzzier Bees: scented candles for every flower
+* Create: compat recipes and tags
 * Charm: barrels, crates and bookcases for every wood type (very low priority until Covalent is updated)
