@@ -10,7 +10,7 @@
 * "Baobab" trees (ditto for acacias)
 * Ebony, found in deserts
 * Larch, found in mountains and cold biomes
-* Mangrove White trees, found in mangroves (duh)
+* Mangrove trees, found in mangroves (duh)
 * Palms, found on beaches, islands and oases. Comes with coconuts, a new food source.
 
 **Mobs**:
