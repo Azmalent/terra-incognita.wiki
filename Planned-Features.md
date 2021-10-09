@@ -47,4 +47,5 @@
 * Patchoulli: an in-game documentation book
 * Buzzier Bees: scented candles for every flower
 * Create: compat recipes and tags
-* Charm: barrels, crates and bookcases for every wood type (very low priority until Covalent is updated)
+* Charm: barrels, crates and bookcases for every wood type (only after Covalent is updated)
+* Dynamic Trees
