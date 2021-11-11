@@ -1,24 +1,18 @@
 **Plants**:
 * Hibiscus Bush and Jasmine: new tall flowers for Jungles
 * Cardinal Flowers for swamps
-* Orchids: jungle flowers that can grow on tree trunks
-* Giant Lily Pads: a humongous lily pad based on Victoria Regia
+* Orchids: jungle flowers that can grow on tree trunks=
 * Puffball Mushrooms: giant ball-like mushrooms that can rarely sprout in plains and forests when it's raining. They will eventually disappear if not harvested in time. If you harvest the puffball before it disappears, you can use it to cook some nourishing dishes.
 
 **Trees**:
 * Huge 2x2 oaks (like in the old Big Trees mod or Recurrent Complex)
 * "Baobab" trees (ditto for acacias)
-* Ebony, found in deserts
 * Larch, found in mountains and cold biomes
-* Mangrove trees, found in mangroves (duh)
-* Palms, found on beaches, islands and oases. Comes with coconuts, a new food source.
 
 **Mobs**:
 * Biome-specific butterfly types
 * Moths that are attracted to light sources
 * Dragonflies
-* Seagulls
-* Eagles
 * Mudskippers
 * Manta Rays?
 * Sloths?
@@ -27,12 +21,9 @@
 * Serpentstone: a beautiful dark green stone
 * Ruin structures
 * Great Forest: an overgrown forest with huge oak trees
-* Mangrove: a marriage between jungle and swamp biomes
 * Oasis: a lush sub-biome found in deserts
 * Waterfall Cliffs: a fantasy mountain biome with huge oaks, conifer trees, lakes and many waterfalls. Inspired by Jade Cliffs and Sacred Springs from BoP
 * Hot Springs: another great biome removed from BoP. Springs will possibly have mild regeneration effects (weaker than vanilla regeneration)
-* Fairy Forest: a magical forest biome with two unique wood types: Sunwood and Moonwood
-* Coal Forest: a swampy rainforest biome with giant dragonflies and Lepidodendron trees. Contains more peat and coal ore than other biomes. Inspired by rainforests of the Carboniferous period.
 
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
@@ -44,8 +35,7 @@
 * Adobe bricks made from peat
 
 **Mod Integration**:
-* Patchoulli: an in-game documentation book
+* Patchouli: an in-game documentation book
 * Buzzier Bees: scented candles for every flower
-* Create: compat recipes and tags
 * Charm: barrels, crates and bookcases for every wood type (only after Covalent is updated)
 * Dynamic Trees
