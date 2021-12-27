@@ -1,6 +1,6 @@
 **[Quark](https://www.curseforge.com/minecraft/mc-mods/quark)**:
 * Vertical planks and slabs, bookshelves, ladders, posts, hedges and leaf carpets for every wood type.
-* Storage blocks for [Hazelnuts](https://github.com/Azmalent/terra-incognita/wiki/Hazel-Trees), [Sour Berries](https://github.com/Azmalent/terra-incognita/wiki/Sour-Berries) and [Swamp Reeds](https://github.com/Azmalent/terra-incognita/wiki/Swamp-Reeds).
+* Storage blocks for [Hazelnuts](https://github.com/Azmalent/terra-incognita/wiki/Trees), [Sour Berries](https://github.com/Azmalent/terra-incognita/wiki/Sour-Berries) and [Swamp Reeds](https://github.com/Azmalent/terra-incognita/wiki/Swamp-Reeds).
 * [Sweet Peas](https://github.com/Azmalent/terra-incognita/wiki/Sweet-Peas) can be burnt to prevent them from growing.
 * Fairy rings can spawn in savannas with [marigolds](https://github.com/Azmalent/terra-incognita/wiki/Flowers) instead of oxeye daisies.
 * [Baskets](https://github.com/Azmalent/terra-incognita/wiki/Baskets) support drop-in.
