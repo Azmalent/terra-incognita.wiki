@@ -1,5 +1,7 @@
 **Butterflies** are flying insects that can currently only be found in plains and forests. They randomly fly around and sometimes land on flowers to rest.
-Butterflies are afraid of players unless they are wearing a [Wreath](https://github.com/Azmalent/terra-incognita/wiki/Wreath).
+Butterflies are afraid of players unless they are wearing a [Wreath](https://github.com/Azmalent/terra-incognita/wiki/).
+
+You can catch butterflies using a bottle. Caught butterflies won't despawn after being released.
 
 There are currently six variants of butterflies:
 * Peacock
