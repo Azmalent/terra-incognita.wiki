@@ -11,7 +11,6 @@
 * "Baobab" trees (ditto for acacias)
 * Larch, found in mountains and cold biomes
 * Ginkgo, rare tree only found in several special biomes
-* Palm, found on beaches and desert oases. Grows coconuts
 * Ebony, found in jungles
 
 **Mobs**:
