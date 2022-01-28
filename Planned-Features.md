@@ -23,7 +23,6 @@
 **Stones**:
 * Serpentstone: a beautiful dark green stone
 * Coquina: a pinkish stone only found in oceans
-* Labradorite:  
 
 **Biomes**:
 * Larch Forest: what it says on the tin
