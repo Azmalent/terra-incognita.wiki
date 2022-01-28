@@ -12,7 +12,7 @@
 * Larch, found in mountains and cold biomes
 * Ginkgo, rare tree only found in several special biomes
 * Palm, found on beaches and desert oases. Grows coconuts
-* Ebony, found in deserts
+* Ebony, found in jungles
 
 **Mobs**:
 * Biome-specific butterfly types
