@@ -26,7 +26,7 @@
 
 **Biomes**:
 * Larch Forest/Snowy Larch Forest: what it says on the tin
-* Dark Swamp: a mix between a swamp and a roofed forest
+* Dark Swamp: a mix between swamp and roofed forest biomes
 * Great Forest: an overgrown forest with huge oak trees
 * Ginkgo Rainforest: a mountainous rainforest with ginkgo trees 
 * Waterfall Cliffs: a fantasy mountain biome with huge oaks, conifers, ginkgo trees, lakes, and many waterfalls. Inspired by Jade Cliffs and Sacred Springs from BoP
