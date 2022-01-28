@@ -31,6 +31,7 @@
 * Waterfall Cliffs: a fantasy mountain biome with huge oaks, conifers, ginkgo trees, lakes, and many waterfalls. Inspired by Jade Cliffs and Sacred Springs from BoP
 * Hot Springs: another great biome removed from BoP. Springs will possibly have mild regeneration effects (weaker than vanilla regeneration)
 * Oasis: a lush sub-biome found in deserts
+* Canyon: a badlands-like biome with lots of ravines
 
 **Tools**:
 * Boomerang: can be used to pick up items and press buttons, comes with unique enchantments
