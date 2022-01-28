@@ -16,9 +16,9 @@
 
 **Mobs**:
 * Biome-specific butterfly types
-* Moths that are attracted to light sources
-* Dragonflies
-* Mudskippers
+* Moths: nocturnal butterflies that are attracted to light sources
+* Dragonflies: ambient insects found in swamps
+* Mudskippers: amphibious fish that can walk on land!
 
 **Stones**:
 * Serpentstone: a beautiful dark green stone
