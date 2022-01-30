@@ -29,7 +29,6 @@
 * Great Forest: an overgrown forest with huge oak trees
 * Ginkgo Rainforest: a mountainous rainforest with ginkgo trees 
 * Waterfall Cliffs: a fantasy mountain biome with huge oaks, conifers, ginkgo trees, lakes, and many waterfalls. Inspired by Jade Cliffs and Sacred Springs from BoP
-* Hot Springs: another great biome removed from BoP. Springs will possibly have mild regeneration effects (weaker than vanilla regeneration)
 * Oasis: a lush sub-biome found in deserts
 * Canyon: a badlands-like biome with lots of ravines
 
