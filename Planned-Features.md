@@ -1,7 +1,6 @@
 **Plants**:
 * Hibiscus Bush and Jasmine: new tall flowers for Jungles
 * Orchids: jungle flowers that can grow on tree trunks
-* Campsis: jungle vines with red, orange, and yellow flowers
 * Cardinal Flowers for swamps
 * Puffball Mushrooms: giant ball-like mushrooms that can rarely sprout in plains and forests when it's raining. They will eventually disappear if not harvested in time. If you harvest the puffball before it disappears, you can use it to cook some nourishing dishes.
 * Shelf Mushrooms, including giant variants you can stand on
@@ -14,20 +13,19 @@
 * Ebony, found in jungles
 
 **Mobs**:
-* Biome-specific butterfly types
-* Moths: nocturnal butterflies that are attracted to light sources
-* Dragonflies: ambient insects found in swamps
+* More biome-specific butterfly types
+* Moth: nocturnal butterfly that's attracted to light sources
+* Dragonfly: ambient insect found in swamps
 * Mudskippers: amphibious fish that can walk on land!
+* Sturgeon: big breedable fish that produces caviar
 
 **Stones**:
 * Serpentstone: a beautiful dark green stone
 * Coquina: a pinkish stone only found in oceans
 
 **Biomes**:
-* Larch Forest/Snowy Larch Forest: what it says on the tin
 * Dark Swamp: a mix between swamp and roofed forest biomes
 * Great Forest: an overgrown forest with huge oak trees
-* Ginkgo Rainforest: a mountainous rainforest with ginkgo trees 
 * Waterfall Cliffs: a fantasy mountain biome with huge oaks, conifers, ginkgo trees, lakes, and many waterfalls. Inspired by Jade Cliffs and Sacred Springs from BoP
 * Oasis: a lush sub-biome found in deserts
 * Canyon: a badlands-like biome with lots of ravines
@@ -44,6 +42,5 @@
 
 **Mod Integration**:
 * Patchouli: an in-game documentation book
-* Buzzier Bees: scented candles for every flower
 * Environmental: slabfish
 * Dynamic Trees
