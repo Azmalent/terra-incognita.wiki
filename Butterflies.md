@@ -21,4 +21,9 @@ There are currently 10 variants of butterflies:
 * Speckled Wood
 * Purple Emperor
 
+**Mountain types**:
+* Ringlet
+* Swallowtail
+* Mourning Cloak
+
 ![Butterflies](https://i.ibb.co/BTZ26rW/2021-03-10-19-20-04.png)
