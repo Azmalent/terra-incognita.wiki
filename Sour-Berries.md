@@ -1,2 +1,2 @@
-Sour Berries are a new crop only found in Muskeg biomes. They grow on water as an aquatic counterpart to Sweet Berries.
+Sour Berries are a new crop only found in snowless Boreal Forests. They grow on water as an aquatic counterpart to Sweet Berries.
 They can be made into jam or pies. To plant sour berries, you need to craft them into sprouts first.
